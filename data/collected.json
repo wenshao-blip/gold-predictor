@@ -1,50 +1,50 @@
 {
-  "timestamp": "2026-12-12 19:54",
+  "timestamp": "2026-12-13 17:43",
   "gold_price": {
     "usd_per_oz": 3731.419922,
-    "timestamp": "2026-12-12 19:54",
+    "timestamp": "2026-12-13 17:43",
     "source": "gold-api.com"
   },
   "vix": {
     "value": 23.25,
-    "timestamp": "2026-12-12 19:54"
+    "timestamp": "2026-12-13 17:43"
   },
   "fx": {
-    "rate": 6.692041,
-    "timestamp": "2026-12-12 19:54"
+    "rate": 6.6956,
+    "timestamp": "2026-12-13 17:43"
   },
-  "cny_per_gram": 802.83,
+  "cny_per_gram": 803.26,
   "news": {
     "market": {
       "name": "市场行情",
       "items": [
         {
           "source": "unknown",
-          "title": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - November 24, 2026",
-          "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-rebounds-nvidia-pmi-natixis-warns",
-          "snippet": "# Gold Price Analysis Today / Forex Gold Analysis / XAU/USD Analysis - November 24, 2026\n## Today's Gold Price\nGold (XAU/USD) rose to around $3,665.70 this morning (November 24, 2026), recovering shar",
-          "published_date": "Tue, 24 Nov 2026 03:22:56 GMT"
+          "title": "Gold Price Forecast: XAU/USD remains moderately bid with $5,100 holding bulls - FXStreet",
+          "url": "https://www.fxstreet.com/news/gold-price-forecast-xau-usd-remains-moderately-bid-with-5-100-holding-bulls-202602121246",
+          "snippet": "# Gold Price Forecast: XAU/USD remains moderately bid with $5,100 holding bulls. Gold (XAU/USD) is trading practically flat at the top of the weekly range on Thursday, with bulls capped right below Fe",
+          "published_date": "Thu, 12 Feb 2026 12:46:38 GMT"
         },
         {
           "source": "unknown",
-          "title": "Gold Forecast: XAU/USD rebounds, but is it out of the woods?",
-          "url": "https://www.fxstreet.com/analysis/gold-price-forecast-xau-usd-rebounds-but-is-it-out-of-the-woods-202611230335",
-          "snippet": "# Gold Price Forecast: XAU/USD rebounds, but is it out of the woods?\n- Gold attempts recovery from 14-month lows early Monday, but struggles near $3,600.\n- US Dollar retreats from 19-month highs even ",
-          "published_date": "Mon, 23 Nov 2026 03:35:55 GMT"
+          "title": "Gold Price Today (Dec. 21, 2025): XAU/USD Near $4,350 as Fed “Pause” Talk Meets $5,000 Forecasts for 2026 - ts2.tech",
+          "url": "https://ts2.tech/en/gold-price-today-dec-21-2025-xau-usd-near-4350-as-fed-pause-talk-meets-5000-forecasts-for-2026/",
+          "snippet": "# Gold Price Today (Dec. 21, 2025): XAU/USD Near $4,350 as Fed “Pause” Talk Meets $5,000 Forecasts for 2026. As of **Sunday, December 21, 2025**, live spot pricing put **gold around $4,352/oz**, keepi",
+          "published_date": "Sun, 21 Dec 2025 17:32:02 GMT"
         },
         {
           "source": "unknown",
-          "title": "Gold (XAU/USD) Price Forecast: Critical Support Holds as Recovery Faces Test | FXEmpire",
-          "url": "https://www.fxempire.com/forecasts/article/gold-xau-usd-price-forecast-critical-support-holds-as-recovery-faces-test-1651460",
-          "snippet": "# Recovery Targets Meet Overhead Resistance\nA touch of the 10-day moving average adds to the potential for support to hold near the $3,715 area. If it does, then a recovery and signs of intraday stren",
-          "published_date": "Thu, 10 Dec 2026 23:00:00 GMT"
+          "title": "Gold Price Breakout? Live XAU/USD Levels and Trading Plan as Safe-Haven Demand Returns - AD HOC NEWS",
+          "url": "https://www.ad-hoc-news.de/boerse/news/ueberblick/gold-price-breakout-live-xau-usd-levels-and-trading-plan-as-safe-haven/68510308",
+          "snippet": "Here’s the fresh Spot Gold analysis for 2026-01-22, with live price context, key support/resistance levels and a concrete Gold price prediction trading setup you can actually use today. The current Go",
+          "published_date": "Thu, 22 Jan 2026 20:41:18 GMT"
         },
         {
           "source": "unknown",
-          "title": "Gold (XAU/USD) Price Forecast: Bullish Recovery Faces Critical Resistance | FXEmpire",
-          "url": "https://www.fxempire.com/forecasts/article/gold-xau-usd-price-forecast-bullish-recovery-faces-critical-resistance-1651851",
-          "snippet": "# First Pullback Finds Fibonacci Support\nBuyers regained control following Friday’s low, and gold is on track to close higher for the day and above the 20-day moving average. If support holds above $3",
-          "published_date": "Fri, 11 Dec 2026 21:46:08 GMT"
+          "title": "Gold Analysis: Prices Remain on Upward Trajectory - DailyForex",
+          "url": "https://www.dailyforex.com/forex-technical-analysis/2026/01/gold-analysis-19-january-2026/239976",
+          "snippet": "Works on providing technical analysis, market news, free signals and more with follow up for at least 12 hours a day, and aims to simplify forex trading and the concept of tra... ## Technical Analysis",
+          "published_date": "Mon, 19 Jan 2026 01:14:45 GMT"
         }
       ]
     },
@@ -79,10 +79,10 @@
         },
         {
           "source": "unknown",
-          "title": "Gold Price Outlook 2026: Can Gold Reclaim Its Record Highs? - Leverage Shares",
-          "url": "https://leverageshares.com/de/insights/gold-price-outlook-2026-can-gold-reclaim-its-record-highs",
-          "snippet": "While the latest recovery is encouraging, it does not yet confirm that the correction has ended. Gold remains caught between two competing forces: demand for protection against financial and geopoliti",
-          "published_date": "Thu, 15 Oct 2026 00:00:00 GMT"
+          "title": "Gold failed as a safe haven in 2026 — Morgan Stanley still calls it the top commodity pick for 2027",
+          "url": "https://finance.yahoo.com/markets/commodities/articles/gold-failed-safe-haven-2026-134500021.html",
+          "snippet": "# Gold failed as a safe haven in 2026 — Morgan Stanley still calls it the top commodity pick for 2027\n## Most Read from MarketWatch\nThe report made the observation that in 2026, especially once the Ir",
+          "published_date": "Thu, 10 Dec 2026 13:45:00 GMT"
         },
         {
           "source": "unknown",
@@ -105,6 +105,13 @@
         },
         {
           "source": "unknown",
+          "title": "2027 Gold Outlook: Structural support amid near-term headwinds",
+          "url": "https://www.ssga.com/us/en/individual/insights/2027-gold-outlook-structural-support-amid-near-term-headwinds",
+          "snippet": "Chinese consumers purchased a record 1,286 tonnes of gold in the first three quarters of 2026 despite elevated prices.24 In July, Hong Kong began testing a central clearing and settlement system, intr",
+          "published_date": "Fri, 11 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "source": "unknown",
           "title": "Central Banks Continue to Buy Gold in 2026. Should Your Retirement Account Follow? | Fortune",
           "url": "https://fortune.com/article/central-banks-and-investors-gold-buying",
           "snippet": "# Why are central banks buying gold in 2026?\nIn the third quarter of 2026, central banks purchased over 321 metric tons of gold—up 8% from the previous quarter and 42% over the last year, according to",
@@ -116,13 +123,6 @@
           "url": "https://finance.yahoo.com/markets/commodities/articles/world-central-banks-track-buy-114500776.html",
           "snippet": "# World central banks are on track to buy more gold in 2026. What do they see coming, and is your nest egg ready?\nCentral banks bought 42% more gold in Q3 2026 than a year earlier in Q3 2025, accordin",
           "published_date": "Tue, 24 Nov 2026 11:45:00 GMT"
-        },
-        {
-          "source": "unknown",
-          "title": "Bobby Sim on Facebook: \"Central banks are buying gold like it is going out of fashion, while everyone else is selling it. Th…\"",
-          "url": "https://www.facebook.com/bobby.sim.3/posts/central-banks-are-buying-gold-like-it-is-going-out-of-fashion-while-everyone-els/10164042557569895",
-          "snippet": "The World Gold Council said on Nov 3 that central banks bought 321 tonnes of gold in the third quarter of 2026. That is up 42% from the same time last year, and the strongest quarter since late 2024. ",
-          "published_date": "Sun, 15 Nov 2026 02:00:03 GMT"
         }
       ]
     },
@@ -152,16 +152,30 @@
         },
         {
           "source": "unknown",
-          "title": "China Gold Reserves, 1977 – 2026 | CEIC Data",
-          "url": "https://www.ceicdata.com/en/indicator/china/gold-reserves",
-          "snippet": "# China Gold Reserves\nCEIC extends history for monthly Gold Reserves. The People's Bank of China provides Gold Reserves in USD. Gold Reserves prior to June 2015 are sourced from the International Mone",
-          "published_date": "Fri, 11 Dec 2026 00:00:00 GMT"
+          "title": "Amitav Paul on Instagram: \"China has been continuously buying gold for 24 months. The People's Bank of China (PBoC) added about…\"",
+          "url": "https://www.instagram.com/p/DgB09xQjNKK",
+          "snippet": "# Amitav Paul on Instagram: \"China has been continuously buying gold for 24 months. The People's Bank of China (PBoC) added about…\"\n\nChina has been continuously buying gold for 24 months.\nThe People's",
+          "published_date": "Sun, 22 Nov 2026 03:21:22 GMT"
         }
       ]
     },
     "afternoon": {
       "name": "午后动态",
       "items": [
+        {
+          "source": "unknown",
+          "title": "Gold Price Today | Gold Spot Price Charts | APMEX",
+          "url": "https://www.apmex.com/gold-price",
+          "snippet": "Gold Price Today | Gold Spot Price Charts | APMEX\n <html>\n<head><meta charset=\"utf-8\"></meta> <title>ns</title> </head>\n<body></body></html> \n\nOpens in a new window Opens an external site Opens an ext",
+          "published_date": "Thu, 26 Nov 2026 10:46:58 GMT"
+        },
+        {
+          "source": "unknown",
+          "title": "Gold Price History: Charts & Data Since 1971",
+          "url": "https://www.usagold.com/daily-gold-price-history",
+          "snippet": "# Gold Firms Near $3,700 as Oil Tumbles and Yields Ease; Silver Lags, Ratio Climbs to 86\nOn December 11, 2026, gold steadied near $3,700 and clawed back part of the week’s post-Fed decline, and this d",
+          "published_date": "Tue, 13 Feb 2024 09:40:14 GMT"
+        },
         {
           "source": "unknown",
           "title": "Gold Price Today in USD – Track Live Spot & Market Insights",
@@ -175,34 +189,15 @@
           "url": "https://goldprice.org/gold-price-today",
           "snippet": "# Gold Price Today\n| Friday 2026/12/11 | Close | $ | % |\n|---|---|---|---|\n| Gold Price | 3720.47 | 55.80 | 1.50% |\n| Silver Price | 43.62 | 0.78 | 1.78% |\n| Gold/Silver Ratio | 85.30 | -0.24 | -0.29%",
           "published_date": "Sat, 12 Dec 2026 02:59:00 GMT"
-        },
-        {
-          "source": "unknown",
-          "title": "Gold Futures Price Today - Investing.com",
-          "url": "https://www.investing.com/commodities/gold",
-          "snippet": "or\n| Name | Last | Chg. % | Vol. | Time | Price |\n| --- | --- | --- | --- | --- | --- |\n|  | 340.79 | +0.78% | 6.95M | 340.79+0.78% | 15:59:59 |\n|  | 69.88 | +0.76% | 4.71M | 69.88+0.76% | 15:59:59 |\n",
-          "published_date": "Fri, 11 Dec 2026 21:41:52 GMT"
-        },
-        {
-          "source": "unknown",
-          "title": "Weekly Gold Price in USD Per Ounce | Chards",
-          "url": "https://www.chards.co.uk/gold-price/weekly-gold-price-usd-per-ounce",
-          "snippet": "Best Sellers\n\nGold Coins\n\nGold Bars\n\nAccessories\n\nBest Sellers\n\nSilver Coins\n\nSilver Bars\n\nAccessories\n\nChards Brand Logo\n\nDue to high demand, orders will be despatched within 2-4 working days. Thank ",
-          "published_date": "Sat, 07 Nov 2026 02:00:00 GMT"
         }
       ]
     }
   },
   "price_history": [
     {
-      "date": "2026-09-21",
-      "usd": 4383.9,
-      "chg": 0
-    },
-    {
       "date": "2026-09-22",
       "usd": 4376.4,
-      "chg": -0.17
+      "chg": 0
     },
     {
       "date": "2026-09-23",
