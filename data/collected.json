@@ -1,50 +1,50 @@
 {
-  "timestamp": "2026-12-17 10:38",
+  "timestamp": "2026-12-18 09:37",
   "gold_price": {
-    "usd_per_oz": 3678.169922,
-    "timestamp": "2026-12-17 10:38",
+    "usd_per_oz": 3701.590088,
+    "timestamp": "2026-12-18 09:37",
     "source": "gold-api.com"
   },
   "vix": {
-    "value": 23.77,
-    "timestamp": "2026-12-17 10:38"
+    "value": 20.38,
+    "timestamp": "2026-12-18 09:37"
   },
   "fx": {
-    "rate": 6.711881,
-    "timestamp": "2026-12-17 10:38"
+    "rate": 6.713024,
+    "timestamp": "2026-12-18 09:37"
   },
-  "cny_per_gram": 793.72,
+  "cny_per_gram": 798.91,
   "news": {
     "market": {
       "name": "市场行情",
       "items": [
         {
           "source": "unknown",
-          "title": "Gold (XAU/USD) Price Forecast: Bearish Momentum Puts Key Support at Risk",
-          "url": "https://www.fxempire.com/forecasts/article/gold-xau-usd-price-forecast-bearish-momentum-puts-key-support-at-risk-1653048",
-          "snippet": "# Gold (XAU/USD) Price Forecast: Bearish Momentum Puts Key Support at Risk\n## Key Support Under Pressure\nGold continued to edge lower on Wednesday, reaching a 10-day low of $3,613 and establishing a l",
-          "published_date": "Wed, 16 Dec 2026 21:50:28 GMT"
+          "title": "Gold Price Forecast: XAU/USD buyers gain support from lower bond yields, ignore firm USD",
+          "url": "https://www.fxstreet.com/analysis/gold-price-forecast-xau-usd-buyers-gain-support-from-lower-bond-yields-ignore-firm-usd-202612150338",
+          "snippet": "# Gold Price Forecast: XAU/USD buyers gain support from lower bond yields, ignore firm USD\n- Gold attracts bids and rebounds 1% to near $3,700 on Tuesday.\n- Lower bond yields have improved the Gold’s ",
+          "published_date": "Tue, 15 Dec 2026 03:38:30 GMT"
         },
         {
           "source": "unknown",
-          "title": "Gold forecast: XAU/USD steadies as the dollar rally runs out of steam",
-          "url": "https://www.stonex.com/en-gb/news-and-analysis/gold-forecast-xau-usd-steadies-as-the-dollar-rally-runs-out-of-steam",
-          "snippet": "# Gold forecast: XAU/USD steadies as the dollar rally runs out of steam\nMarket Analyst\n\nGold has steadied and turned positive on the week, as the dollar rally runs out of steam despite a run of strong",
-          "published_date": "Thu, 03 Dec 2026 00:00:00 GMT"
+          "title": "Gold (XAUUSD) & Silver Price Forecast: Gold Holds $3,658.48 Pivot as Williams Backs Hikes | FXEmpire",
+          "url": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-gold-holds-3658-48-pivot-as-williams-backs-hikes-1652769",
+          "snippet": "Gold has a slight bearish lean while it stays below the 50 and 200 moving averages, and is trading near $3,683 on Wednesday as it tests the rising trendline from the November 25 low. A break below $3,",
+          "published_date": "Wed, 16 Dec 2026 06:42:13 GMT"
         },
         {
           "source": "unknown",
-          "title": "Gold forecast: Dollar strength sends XAU/USD back to 3,500?",
-          "url": "https://www.youtube.com/watch?v=owW8C3waE8Y",
-          "snippet": "# Gold forecast: Dollar strength sends XAU/USD back to 3,500?\n## Channel: FOREX.com (verified)\n39.1K subscribers\n5 likes\n\n### Description\n60 views\nPosted: 2026-12-16\nGold price forecast turns lower as",
-          "published_date": "Wed, 16 Dec 2026 00:00:00 GMT"
+          "title": "Gold (XAUUSD) & Silver Price Forecast: RBA Reveals 36-Tonne Sale, Can Gold Hold $3,652.72? | FXEmpire",
+          "url": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-rba-reveals-36-tonne-sale-can-gold-hold-3652-72-1652363",
+          "snippet": "Gold has a slight bullish lean while it holds above the $3,652.72 pivot, and is trading near $3,705 on Tuesday after bouncing from a rising trendline that starts at the November 26 low. A break above ",
+          "published_date": "Tue, 15 Dec 2026 05:57:14 GMT"
         },
         {
           "source": "unknown",
-          "title": "Gold (XAU) Price Today, Live Chart & Forecasts | FXEmpire",
-          "url": "https://www.fxempire.com/commodities/gold",
-          "snippet": "featured\n\nAdvertisement\n\nAdvertisement\n\nXAU\n\nGold Price\n\n3,780.835\n\nUSD\n\n+28\n\n+0.75%\n\nDec 09, 9:55 AM UTC\n\nOpen\n\n# Gold\n\n### Events that move gold\n\nFriday, December 4, 2026 [...] Time zone: GMT +00:00",
-          "published_date": "Wed, 09 Dec 2026 09:00:00 GMT"
+          "title": "Gold (XAUUSD) & Silver Price Forecast: China Buys the Dip, Can Gold Clear $3,685.50? | FXEmpire",
+          "url": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-china-buys-the-dip-can-gold-clear-3685-50-1653078",
+          "snippet": "# Gold (XAUUSD) & Silver Price Forecast: China Buys the Dip, Can Gold Clear $3,685.50?\n## Key Points:\nGold has a slight bullish lean while it holds above $3,642.71, and is trading near $3,679 on Thurs",
+          "published_date": "Thu, 17 Dec 2026 06:00:00 GMT"
         }
       ]
     },
@@ -53,31 +53,31 @@
       "items": [
         {
           "source": "unknown",
-          "title": "How Will Fed Decision Affect Gold Prices, and What Does It Take to Break $3,800?",
-          "url": "https://www.tradingkey.com/analysis/commodities/metal/262341047-how-fed-decision-shapes-gold-path-tradingkey",
-          "snippet": "# How Will Fed Decision Affect Gold Prices, and What Does It Take to Break $3,800?\n## How Does the Fed Decision Impact Gold Prices?\nFrom the perspective of gold's pricing dynamics, interest rate hikes",
-          "published_date": "Wed, 09 Dec 2026 06:00:00 GMT"
+          "title": "Gold struggles below $3,700 as hawkish Fed outlook caps upside",
+          "url": "https://www.fxstreet.com/news/gold-holds-firm-as-us-dollar-eases-hawkish-fed-outlook-caps-upside-202612171106",
+          "snippet": "# Gold struggles below $3,700 as hawkish Fed outlook caps upside\nThe pullback in the US Dollar appears largely technical amid overbought conditions, with the broader fundamental backdrop still favorab",
+          "published_date": "Thu, 17 Dec 2026 11:06:19 GMT"
         },
         {
           "source": "unknown",
-          "title": "How Do Federal Reserve Interest Rates Affect Gold and Silver Prices?",
-          "url": "https://groww.in/blog/fed-interest-rates-and-gold-and-silver-prices",
-          "snippet": "The Federal Reserve interest rates have a strong inverse relationship with gold rates and silver rates. Gold and silver don’t pay interest; therefore, when interest rates rise, the opportunity cost of",
-          "published_date": "Thu, 10 Dec 2026 07:00:00 GMT"
+          "title": "Gold prices slip amid firmer dollar, Fed rate hike expectations By Investing.com",
+          "url": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837",
+          "snippet": "Investing.com - Gold prices edged lower on Wednesday, as a stronger U.S. dollar and expectations for further Federal Reserve interest rate hikes reduced the appeal of non-yielding bullion. Get premium",
+          "published_date": "Wed, 16 Dec 2026 03:59:47 GMT"
         },
         {
           "source": "unknown",
-          "title": "Gold, Silver Prices Sink as Fed Hikes Rates — Rebound to Come? | INN",
-          "url": "https://investingnews.com/federal-reserve-gold-price",
-          "snippet": "Written by Charlotte McLeod\n\nDec. 09, 2026 12:30PM PST\n\nGold and silver prices fell in the immediate aftermath of the US Federal Reserve's 25 basis point interest rate hike.\n\nGold letters spelling \"Fe",
-          "published_date": "Wed, 09 Dec 2026 19:30:00 GMT"
+          "title": "Gold rises from two-week low as dollar eases, Fed outlook caps gains",
+          "url": "https://www.cnbc.com/2026/12/17/gold-price-today-federal-reserve-metals.html",
+          "snippet": "# Gold rises from two-week low as dollar eases, Fed outlook caps gains\nGold prices rose on Thursday, rebounding from a two-week low hit in the previous session, as the dip in prices spurred bargain-hu",
+          "published_date": "Thu, 17 Dec 2026 05:21:31 GMT"
         },
         {
           "source": "unknown",
-          "title": "Mint on Facebook: \"Gold price prediction: The US Federal Reserve's interest rate decision is expected to be the biggest…\"",
-          "url": "https://www.facebook.com/mint.live/posts/gold-price-prediction-the-us-federal-reserves-interest-rate-decision-is-expected/1628599742643073",
-          "snippet": "# Mint on Facebook: \"Gold price prediction: The US Federal Reserve's interest rate decision is expected to be the biggest…\"\n\nGold price prediction: The US Federal Reserve's interest rate decision is e",
-          "published_date": "Wed, 02 Dec 2026 15:20:23 GMT"
+          "title": "Gold price dips to two-week low as dollar, yields rise; Fed hike concerns loom - MINING.COM",
+          "url": "https://www.mining.com/web/gold-price-dips-to-two-week-low-as-dollar-yields-rise-fed-hike-concerns-loom",
+          "snippet": "# Gold price dips to two-week low as dollar, yields rise; Fed hike concerns loom\nStock image.\n\nGold prices fell more than 2% to a two-week low on Wednesday, as a stronger dollar weighed, while persist",
+          "published_date": "Wed, 16 Dec 2026 23:00:00 GMT"
         }
       ]
     },
@@ -86,31 +86,31 @@
       "items": [
         {
           "source": "unknown",
-          "title": "Gold 2026 Midyear Outlook: A tug-of-war between tactical and structural momentum",
-          "url": "https://www.ssga.com/uk/en_gb/institutional/insights/gold-2026-midyear-outlook-a-tug-of-war-between-tactical-and-structural-momentum",
-          "snippet": "On balance, that combination of weaker growth, sticky inflation, and eventual policy easing would likely be supportive of gold.\n\nCentral banks continue to buy bullion, with demand accelerating in Q1 2",
-          "published_date": "Wed, 10 Jun 2026 00:00:00 GMT"
+          "title": "Gold Price Prediction 2026: Where Will Gold Land After the Historic Correction?",
+          "url": "https://www.mitrade.com/ae-en/insights/commodity/invest-in-gold/gold-price-forecast",
+          "snippet": "# Gold Price Prediction 2026: Where Will Gold Land After the Historic Correction?\n## What Caused This Trend?\n- Geopolitical uncertainty: The Russia–Ukraine war and conflicts in the Middle East encoura",
+          "published_date": "Tue, 14 Jul 2026 02:54:26 GMT"
         },
         {
           "source": "unknown",
-          "title": "Gold’s Safe-Haven Paradox: Three Lessons from 2026 – AGF Perspectives",
-          "url": "https://perspectives.agf.com/golds-safe-haven-paradox-three-lessons-from-2026",
-          "snippet": "For Print Only Logo\n\n# Gold’s Safe-Haven Paradox: Three Lessons from 2026\n\n##### Author: John Kratochwil\n\n### November 23, 2026\n\nGold generates no cash flow, but it carries no credit risk and has no i",
-          "published_date": "Mon, 23 Nov 2026 16:27:39 GMT"
+          "title": "After Gold Falls Below $4,000, U.S. Midterm Elections May Be the Key to a Reversal in Safe-Haven Demand — BigGo Finance",
+          "url": "https://finance.biggo.com/news/27005e49-9381-4cee-aa41-7e52a29de399",
+          "snippet": "# After Gold Falls Below $4,000, U.S. Midterm Elections May Be the Key to a Reversal in Safe-Haven Demand\nThe two forces weighing on gold are clear. First, rising real yields and a firm dollar put non",
+          "published_date": "Mon, 02 Nov 2026 23:35:48 GMT"
         },
         {
           "source": "unknown",
-          "title": "Gold Price Outlook 2026: Can Gold Reclaim Its Record Highs? - Leverage Shares",
-          "url": "https://leverageshares.com/fr/insights/gold-price-outlook-2026-can-gold-reclaim-its-record-highs",
-          "snippet": "While the latest recovery is encouraging, it does not yet confirm that the correction has ended. Gold remains caught between two competing forces: demand for protection against financial and geopoliti",
-          "published_date": "Thu, 15 Oct 2026 00:00:00 GMT"
+          "title": "Gold as a Safe Haven for Investors – and How It Can Work in a Diversified Portfolio | Chase",
+          "url": "https://www.chase.com/personal/investments/learning-and-insights/article/what-role-should-gold-play-in-a-diversified-portfolio",
+          "snippet": "# Gold as a safe haven for investors – and how it can work in a diversified portfolio\n## Gold price outlook: What’s driving the rally and what to expect for the rest of 2026\n“The initial catalyst appe",
+          "published_date": "Mon, 24 Aug 2026 00:00:00 GMT"
         },
         {
           "source": "unknown",
-          "title": "Is Gold Still a Safe Haven in 2026?",
-          "url": "https://www.wealthion.com/learn/is-gold-still-a-safe-haven",
-          "snippet": "# Is Gold Still a Safe Haven in 2026? What It Protects Against and Its Role in a Portfolio\n## What does gold protect against?\nA safe haven during financial stress: something investors seek when they f",
-          "published_date": "Thu, 19 Nov 2026 21:12:51 GMT"
+          "title": "Gold Holds Above $3,600 as Safe-Haven Demand Persists",
+          "url": "https://www.tradingpedia.com/2026/11/23/gold-holds-above-3600-as-safe-haven-demand-persists",
+          "snippet": "# Key Moments\n- Gold (XAU/USD) extended its rebound in early European trade on Monday after hitting its weakest level since September 2025 near $3,500 on Friday.\n- A pullback in US bond yields and a s",
+          "published_date": "Mon, 23 Nov 2026 06:00:00 GMT"
         }
       ]
     },
@@ -119,31 +119,31 @@
       "items": [
         {
           "source": "unknown",
-          "title": "Gold Prices in 2026: What’s Driving the Market | Sanctuary Metals",
-          "url": "https://www.sanctuarymetals.com/gold-prices-in-2026-whats-driving-the-market",
-          "snippet": "# Key takeaways\n- Support: Central banks bought a net 321 tonnes in Q3 2026, and gold ETF holdings reached a record, according to the World Gold Council.\n- For retirement savers: A pullback like this ",
-          "published_date": "Fri, 20 Nov 2026 07:00:26 GMT"
+          "title": "Gold ETFs Lost 45 Tonnes. Central Banks Bought 289.",
+          "url": "https://goldsilver.com/industry-news/goldsilver-news/gold-etf-outflows-central-bank-buying-q2-2026",
+          "snippet": "# Why Did Gold ETF Investors Sell in Q2 2026?\n## Why Are Central Banks Still Buying Gold at These Prices?\nThe reason is straightforward. Central banks do not run quarterly performance books. Instead, ",
+          "published_date": "Fri, 31 Jul 2026 16:08:52 GMT"
         },
         {
           "source": "unknown",
-          "title": "What Australia’s gold sale tells us about central bank demand",
-          "url": "https://think.ing.com/articles/what-australias-gold-sale-tells-us-about-central-bank-demand",
-          "snippet": "# What Australia’s gold sale tells us about central bank demand\n## Australia holds a fraction of the gold reserves of major central banks\nOfficial gold reserves, tonnes, Q3 2026\n\nImage 12: - Source: W",
-          "published_date": "Wed, 16 Dec 2026 00:00:00 GMT"
+          "title": "Gold Price - XAU/USD Q4 2026: Can the Support Drive a Recovery? for OANDA:XAUUSD by tohaitrieu — TradingView",
+          "url": "https://www.tradingview.com/chart/XAUUSD/Hqb6Hf49-Gold-Price-XAU-USD-Q4-2026-Can-the-Support-Drive-a-Recovery",
+          "snippet": "# Gold Price - XAU/USD Q4 2026: Can the Support Drive a Recovery?\nThis article walks through demand, conflict, bond yields, inflation, interest rates and technicals to answer one question: is that sup",
+          "published_date": "Wed, 28 Oct 2026 03:11:36 GMT"
         },
         {
           "source": "unknown",
-          "title": "The Facts on Facebook: \"The World Gold Council’s (WGC) late-2026 research—spanning its Q3 2026 Gold Demand Trends (November …\"",
-          "url": "https://www.facebook.com/groups/505025133344498/posts/2719603768553279",
-          "snippet": "Central banks have fundamentally altered gold’s demand floor, buying aggressively regardless of price volatility:\n * Outpacing 2025 Accumulation: Following a slow Q1, central bank net purchases surged",
-          "published_date": "Sun, 13 Dec 2026 18:08:42 GMT"
+          "title": "Your gold ETFs are falling, but central banks continue buying bullion. Is this a sign to invest in yellow metal? - The Economic Times",
+          "url": "https://m.economictimes.com/markets/commodities/your-gold-etfs-are-falling-but-central-banks-continue-buying-bullion-is-this-a-sign-to-invest-in-yellow-metal/articleshow/136125519.cms",
+          "snippet": "According to\n\nThe purchases were up 8.5% from the 296.3 tonnes acquired in the previous quarter and significantly higher than the 57 tonnes bought in the first quarter. This takes central banks' total",
+          "published_date": "Tue, 24 Nov 2026 00:00:00 GMT"
         },
         {
           "source": "unknown",
-          "title": "Central Banks Continue to Buy Gold in 2026. Should Your Retirement Account Follow? | Fortune",
-          "url": "https://fortune.com/article/central-banks-and-investors-gold-buying",
-          "snippet": "# Why are central banks buying gold in 2026?\nIn the third quarter of 2026, central banks purchased over 321 metric tons of gold—up 8% from the previous quarter and 42% over the last year, according to",
-          "published_date": "Thu, 10 Dec 2026 20:29:52 GMT"
+          "title": "Why Is the Gold Price Falling Even as Investors and Central Banks Pile In?",
+          "url": "https://global.morningstar.com/en-gb/markets/investors-keep-buying-gold-etfs-even-prices-fall",
+          "snippet": "# Why Is the Gold Price Falling Even as Investors and Central Banks Pile In?\n## Who Really Sets the Price of Gold?\nHowever, intent remains strong. In the WGC’s 2026 survey of 76 central banks, 89% exp",
+          "published_date": "Fri, 30 Oct 2026 00:00:00 GMT"
         }
       ]
     },
@@ -152,31 +152,31 @@
       "items": [
         {
           "source": "unknown",
-          "title": "China extends gold-buying streak to 25 months as central bank demand remains strong | Kitco News",
-          "url": "https://www.kitco.com/news/article/2026-12-07/china-extends-gold-buying-streak-25-months-central-bank-demand-remains",
-          "snippet": "(Kitco News) - Central bank demand remains a powerful force in the gold market, with China extending its gold-buying streak to 25 consecutive months.\n\nCiting updated reserve data from the People’s Ban",
-          "published_date": "Mon, 07 Dec 2026 18:39:47 GMT"
+          "title": "China’s gold buying reflects push to diversify reserves and household demand | The Business Standard",
+          "url": "https://www.tbsnews.net/explainer/chinas-gold-buying-reflects-push-diversify-reserves-and-household-demand-1576336",
+          "snippet": "# China’s gold buying reflects push to diversify reserves and household demand\nChina's sustained accumulation of gold reflects efforts by its central bank to diversify foreign reserves and reduce expo",
+          "published_date": "Sun, 18 Oct 2026 08:20:00 GMT"
         },
         {
           "source": "unknown",
-          "title": "China set to become third-largest country holder of official gold reserves - MINING.COM",
-          "url": "https://www.mining.com/web/china-set-to-become-third-largest-country-holder-of-official-gold-reserves",
-          "snippet": "# China set to become third-largest country holder of official gold reserves\nChina has likely overtaken France and Italy in the global gold-reserve rankings, leaving only the US, Germany and the IMF w",
-          "published_date": "Mon, 07 Dec 2026 18:00:00 GMT"
+          "title": "China’s central bank buys 21 tonnes of gold in September, largest monthly purchase in 3 years | Kitco News",
+          "url": "https://www.kitco.com/news/article/2026-10-07/chinas-central-bank-buys-21-tonnes-gold-september-largest-monthly-purchase",
+          "snippet": "(Kitco News) – China ramped up its gold purchases in September as bullion prices declined, recording the largest monthly increase in its official reserves in three years, the People’s Bank of China an",
+          "published_date": "Wed, 07 Oct 2026 13:36:32 GMT"
         },
         {
           "source": "unknown",
-          "title": "China gold market update: Robust demand in October | Post by Ray Jia | Insights | World Gold Council",
-          "url": "https://www.gold.org/goldhub/gold-focus/2026/11/china-gold-market-update-robust-demand-october",
-          "snippet": "# China gold market update: Robust demand in October\n## Highlights\n- Gold futures trading at the Shanghai Futures Exchange (SHFE) cooled further\n- Gold withdrawals from the Shanghai Gold Exchange (SGE",
-          "published_date": "Tue, 17 Nov 2026 00:00:00 GMT"
+          "title": "China gold market update: June concludes a divided H1 | Post by Ray Jia | Insights | World Gold Council",
+          "url": "https://www.gold.org/goldhub/gold-focus/2026/07/china-gold-market-update-june-concludes-divided-h1",
+          "snippet": "# China gold market update: June concludes a divided H1\n## The PBoC extends its gold purchasing streak\nThe PBoC reported a 15t gold purchase in June, the largest since October 2023 (Chart 5). China’s ",
+          "published_date": "Tue, 14 Jul 2026 00:00:00 GMT"
         },
         {
           "source": "unknown",
-          "title": "Reuters on Facebook: \"China set to become third-largest country holder of official gold reserves Click the link in the com…\"",
-          "url": "https://www.facebook.com/Reuters/posts/china-set-to-become-third-largest-country-holder-of-official-gold-reservesclick-/1762282422429149",
-          "snippet": "# Reuters on Facebook: \"China set to become third-largest country holder of official gold reserves Click the link in the com…\"\n\nChina set to become third-largest country holder of official gold reserv",
-          "published_date": "Mon, 07 Dec 2026 20:01:02 GMT"
+          "title": "PBOC Extends Gold Buying Streak to 23 Months, Holdings Hit Record High in September — BigGo Finance",
+          "url": "https://finance.biggo.com/news/304bf858-9886-4e9d-a807-275ee78a0680",
+          "snippet": "# PBOC Extends Gold Buying Streak to 23 Months, Holdings Hit Record High in September\nPBOC Extends Gold Buying Streak to 23 Months, Holdings Hit Record High in September\n\nThe People's Bank of China (P",
+          "published_date": "Wed, 07 Oct 2026 04:55:15 GMT"
         }
       ]
     },
@@ -185,45 +185,40 @@
       "items": [
         {
           "source": "unknown",
-          "title": "Gold (Gold) Stock, Price, News, Quotes, Forecast and Insights | MSN Money",
-          "url": "https://www.msn.com/en-us/money/markets/commoditydetails/fi-auvwoc?ocid=mxabrhdd",
-          "snippet": "market open • as of Dec 15, 09:14 PM EST ‎-45.70 (‎-1.22%) Gold price today: Gold slides 1.3% as Fed hikes and signals more in",
-          "published_date": "Wed, 16 Dec 2026 02:00:00 GMT"
+          "title": "Gold edges higher, but stronger dollar and Fed hike bets limit upside",
+          "url": "https://www.investing.com/news/commodities-news/gold-edges-higher-but-stronger-dollar-and-fed-hike-bets-limit-upside-5091443",
+          "snippet": "# Gold edges higher, but stronger dollar and Fed hike bets limit upside\nGC+1.60%\n\nSI+2.75%\n\nInvesting.com-- Gold prices edged higher in Asian trading Thursday after falling sharply in the previous ses",
+          "published_date": "Thu, 17 Dec 2026 01:58:59 GMT"
         },
         {
           "source": "unknown",
-          "title": "Gold price, trend and analysis — AD Analytics Intelligence",
-          "url": "https://www.adanalyticsintel.com/commodities/gold",
-          "snippet": "ADAnalytics Intelligence\n\nMarket System\n\nGC=F · $/oz · futures\n\n# Gold\n\n—\n\n—\n\nConnecting to live prices…\n\nWhich way is it trending right now?\n\n—\n\n48 h agonow\n\nWhat kind of market is it?\n\n—\n\nWhy is it ",
-          "published_date": "Sat, 24 Oct 2026 04:00:00 GMT"
+          "title": "Gold rises from two-week low as dollar eases, Fed outlook caps gains",
+          "url": "https://www.cnbc.com/2026/12/17/gold-price-today-federal-reserve-metals.html",
+          "snippet": "# Gold rises from two-week low as dollar eases, Fed outlook caps gains\nGold prices rose on Thursday, rebounding from a two-week low hit in the previous session, as the dip in prices spurred bargain-hu",
+          "published_date": "Thu, 17 Dec 2026 05:21:31 GMT"
         },
         {
           "source": "unknown",
-          "title": "Gold (Gold) Stock, Price, News, Quotes, Forecast and Insights | MSN Money",
-          "url": "https://www.msn.com/en-us/money/markets/commoditydetails/fi-auvwoc?ocid=mailsignout%2Cientp",
-          "snippet": "Gold\n\nCOMEX • delayed by 10 minutes  • CURRENCY IN USD \n\nGold - Dec 2026 (Gold)\n\nGold - Dec 20263,727.30‎+1.02%\n\n3,727.30\n\nmarket open\n\n‎+37.70 (‎+1.02%)\n\nQuick compare\n\nPrevious Close\n\n‎3,689.60\n\nVol",
-          "published_date": "Thu, 10 Dec 2026 02:00:00 GMT"
+          "title": "Gold price dips to two-week low as dollar, yields rise; Fed hike concerns loom - MINING.COM",
+          "url": "https://www.mining.com/web/gold-price-dips-to-two-week-low-as-dollar-yields-rise-fed-hike-concerns-loom",
+          "snippet": "# Gold price dips to two-week low as dollar, yields rise; Fed hike concerns loom\nStock image.\n\nGold prices fell more than 2% to a two-week low on Wednesday, as a stronger dollar weighed, while persist",
+          "published_date": "Wed, 16 Dec 2026 23:00:00 GMT"
         },
         {
           "source": "unknown",
-          "title": "Current Precious Metals Prices - Manhattan Gold & Silver",
-          "url": "https://www.mgsrefining.com/resources/current-precious-metal-prices",
-          "snippet": "# Current Precious Metal Prices\nManhattan Gold & Silver’s focus has always been exclusively recycling precious metals from other businesses. [...] \n\n## Precious Metals Prices Chart Updated Daily\nWe wo",
-          "published_date": "Tue, 17 Nov 2026 02:00:00 GMT"
+          "title": "Gold and silver rebound as U.S. dollar eases, Wall Street surges despite elevated Treasury yields – Kitco PM Report",
+          "url": "https://www.kitco.com/news/article/2026-12-17/gold-and-silver-rebound-us-dollar-eases-wall-street-surges-despite-elevated",
+          "snippet": "# Gold and silver rebound as U.S. dollar eases, Wall Street surges despite elevated Treasury yields – Kitco PM Report\nSpot gold was last trading at $3,693.20 an ounce, up $36.30, or 0.99%, while silve",
+          "published_date": "Thu, 17 Dec 2026 21:55:17 GMT"
         }
       ]
     }
   },
   "price_history": [
     {
-      "date": "2026-09-25",
-      "usd": 4321.2,
-      "chg": 0
-    },
-    {
       "date": "2026-09-28",
       "usd": 4168.4,
-      "chg": -3.54
+      "chg": 0
     },
     {
       "date": "2026-09-29",
@@ -502,8 +497,13 @@
     },
     {
       "date": "2026-12-16",
-      "usd": 3701.7,
-      "chg": -0.97
+      "usd": 3638.8,
+      "chg": -2.66
+    },
+    {
+      "date": "2026-12-17",
+      "usd": 3725.5,
+      "chg": 2.38
     }
   ]
 }
