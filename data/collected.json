@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-26 10:28",
+  "timestamp": "2026-12-27 09:45",
   "gold_price": {
     "usd_per_oz": 3636.98999,
-    "timestamp": "2026-12-26 10:28",
+    "timestamp": "2026-12-27 09:45",
     "source": "gold-api.com"
   },
   "vix": {
     "value": 14.82,
-    "timestamp": "2026-12-26 10:28"
+    "timestamp": "2026-12-27 09:45"
   },
   "fx": {
-    "rate": 6.688591,
-    "timestamp": "2026-12-26 10:28"
+    "rate": 6.690327,
+    "timestamp": "2026-12-27 09:45"
   },
-  "cny_per_gram": 782.11,
+  "cny_per_gram": 782.31,
   "news": {
     "market": {
       "name": "市场行情",
@@ -53,6 +53,13 @@
       "items": [
         {
           "source": "unknown",
+          "title": "How Federal Reserve Policy Affects Gold Prices | Cedar Gold",
+          "url": "https://cedargoldgroup.com/the-retirement-risk-the-fed-creates-that-nobody-warns-you-about",
+          "snippet": "# Table of Contents\n## Dollar Strength and Its Complicated Relationship with Gold\nWhen the dollar strengthens, each dollar buys more gold, which means fewer dollars are needed to purchase an ounce. Fo",
+          "published_date": "Sat, 06 Jun 2026 03:30:52 GMT"
+        },
+        {
+          "source": "unknown",
           "title": "Federal Reserve Rate Hike Expectations and… | BrokerSift",
           "url": "https://brokersift.com/news/federal-reserve-rate-hike-expectations-and-their-potential-market-influe-5ab2ec",
           "snippet": "# Federal Reserve Rate Hike Expectations and Their Potential Market Influence\n## Implications for Gold (XAU/USD)\nGold, often seen as a safe-haven asset, typically has an inverse relationship with inte",
@@ -60,24 +67,17 @@
         },
         {
           "source": "unknown",
-          "title": "Gold prices fell sharply after the Fed raised interest rates; what is the long-term trend?",
-          "url": "https://www.vietnam.vn/en/gia-vang-giam-manh-sau-khi-fed-tang-lai-suat-xu-huong-dai-han-ra-sao",
-          "snippet": "Speaking to a reporter from Dan Tri newspaper , expert Le Xuan Nghia commented that the Fed's interest rate hike will create further impetus for the US dollar to appreciate, thereby putting downward p",
-          "published_date": "Thu, 17 Sep 2026 05:40:40 GMT"
-        },
-        {
-          "source": "unknown",
           "title": "How and Why Interest Rate Changes by the Federal Reserve Affect the US Dollar and Gold Prices",
           "url": "https://metalsedge.com/how-and-why-interest-rate-changes-by-the-federal-reserve-affect-the-us-dollar-and-gold-prices",
-          "snippet": "# How and Why Interest Rate Changes by the Federal Reserve Affect the US Dollar and Gold Prices\nUnderstanding how interest rate changes by the Federal Reserve affect the strength of the U.S. dollar is",
+          "snippet": "# How and Why Interest Rate Changes by the Federal Reserve Affect the US Dollar and Gold Prices\nA stronger dollar makes gold and silver more expensive for buyers using other currencies. This generally",
           "published_date": "Mon, 10 Jun 2024 14:02:54 GMT"
         },
         {
           "source": "unknown",
-          "title": "How Federal Reserve Interest Rates, Inflation and the US Dollar Influence Gold Prices (XAUUSD) | Bucks Learning",
-          "url": "https://buckslearning.com/blog-details.php?slug=how-federal-reserve-interest-rates-inflation-and-the-us-dollar-influence-gold-prices-xauusd",
-          "snippet": "# 1. Federal Reserve Interest Rate Decisions and Gold\nWhen the Federal Reserve increases interest rates, interest-bearing investments such as US Treasury securities and savings instruments can become ",
-          "published_date": "Fri, 04 Dec 2026 12:00:00 GMT"
+          "title": "Gold prices fell sharply after the Fed raised interest rates; what is the long-term trend?",
+          "url": "https://www.vietnam.vn/en/gia-vang-giam-manh-sau-khi-fed-tang-lai-suat-xu-huong-dai-han-ra-sao",
+          "snippet": "When interest rates in the US rise, assets priced in USD become more attractive, potentially driving capital flows toward the greenback. A stronger USD is generally detrimental to gold, as the preciou",
+          "published_date": "Thu, 17 Sep 2026 05:40:40 GMT"
         }
       ]
     },
@@ -166,17 +166,17 @@
         },
         {
           "source": "unknown",
+          "title": "China Gold Reserves: Holdings, Strategy and Trends",
+          "url": "https://www.bullionstar.co.nz/gold-university/central-bank-gold-policies-peoples-bank-china",
+          "snippet": "# China Gold Reserves: Holdings, Strategy, and Recent Trends\n- China’s central bank, the People’s Bank of China (PBoC), officially holds 2,366 tonnes of gold, a record high following 21 consecutive mo",
+          "published_date": null
+        },
+        {
+          "source": "unknown",
           "title": "China's gold reserves lag global average at 8%",
           "url": "https://www.nukoud.com/markets-data/china-s-gold-vault-push-a-long-road-to-catch-the-global-average",
           "snippet": "# PBoC Buying Accelerates After 21 Months of Accumulation\nThe People's Bank of China(PBoC) added 19.9 tonnes of gold in July 2026, its largest single-month purchase since October 2023, taking total re",
           "published_date": "Wed, 26 Aug 2026 09:35:30 GMT"
-        },
-        {
-          "source": "unknown",
-          "title": "China gold purchase August 2026 largest since 2023 | GoldRate.info",
-          "url": "https://goldrate.info/blog/china-gold-purchase-august-2026-largest",
-          "snippet": "The People’s Bank of China (PBoC) added 650,000 troy ounces of gold to its reserves in August, marking the largest monthly increase since late 2023 and the 22nd successive month of purchases. The cont",
-          "published_date": "Mon, 14 Sep 2026 15:10:32 GMT"
         }
       ]
     },
