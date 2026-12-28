@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-27 09:45",
+  "timestamp": "2026-12-28 10:16",
   "gold_price": {
-    "usd_per_oz": 3636.98999,
-    "timestamp": "2026-12-27 09:45",
+    "usd_per_oz": 3612.219971,
+    "timestamp": "2026-12-28 10:16",
     "source": "gold-api.com"
   },
   "vix": {
     "value": 14.82,
-    "timestamp": "2026-12-27 09:45"
+    "timestamp": "2026-12-28 10:16"
   },
   "fx": {
-    "rate": 6.690327,
-    "timestamp": "2026-12-27 09:45"
+    "rate": 6.685703,
+    "timestamp": "2026-12-28 10:16"
   },
-  "cny_per_gram": 782.31,
+  "cny_per_gram": 776.45,
   "news": {
     "market": {
       "name": "市场行情",
@@ -41,10 +41,10 @@
         },
         {
           "source": "unknown",
-          "title": "GOLD Forecast and XAU/USD Analysis for January 14, 2026 - FOREX24.PRO",
-          "url": "https://forex24.pro/gold-price-forecast/gold-forecast-and-xau-usd-analysis-for-january-14-2026",
-          "snippet": "XAU/USD quotes continue to move within a rising trend and a bullish channel. At the time of this forecast, the price of gold today is $4,597 per troy ounce. Moving averages indicate a short-term bulli",
-          "published_date": "Tue, 13 Jan 2026 19:49:06 GMT"
+          "title": "Gold Price Forecast Today: XAU/USD Below $4,050 Fed Impact",
+          "url": "https://livepriceofgoold.com/gold-price-forecast-xau-usd-today",
+          "snippet": "# Gold Price Forecast Today: XAU/USD Below $4,050 Fed Impact\n## Gold Price Forecast: XAU/USD Sellers Keep the Upper Hand Below the 21-Day SMA\nSummary Answer: Gold remains under seller control as long ",
+          "published_date": "Thu, 16 Jul 2026 19:52:59 GMT"
         }
       ]
     },
@@ -67,17 +67,17 @@
         },
         {
           "source": "unknown",
-          "title": "How and Why Interest Rate Changes by the Federal Reserve Affect the US Dollar and Gold Prices",
-          "url": "https://metalsedge.com/how-and-why-interest-rate-changes-by-the-federal-reserve-affect-the-us-dollar-and-gold-prices",
-          "snippet": "# How and Why Interest Rate Changes by the Federal Reserve Affect the US Dollar and Gold Prices\nA stronger dollar makes gold and silver more expensive for buyers using other currencies. This generally",
-          "published_date": "Mon, 10 Jun 2024 14:02:54 GMT"
-        },
-        {
-          "source": "unknown",
           "title": "Gold prices fell sharply after the Fed raised interest rates; what is the long-term trend?",
           "url": "https://www.vietnam.vn/en/gia-vang-giam-manh-sau-khi-fed-tang-lai-suat-xu-huong-dai-han-ra-sao",
           "snippet": "When interest rates in the US rise, assets priced in USD become more attractive, potentially driving capital flows toward the greenback. A stronger USD is generally detrimental to gold, as the preciou",
           "published_date": "Thu, 17 Sep 2026 05:40:40 GMT"
+        },
+        {
+          "source": "unknown",
+          "title": "How and Why Interest Rate Changes by the Federal Reserve Affect the US Dollar and Gold Prices",
+          "url": "https://metalsedge.com/how-and-why-interest-rate-changes-by-the-federal-reserve-affect-the-us-dollar-and-gold-prices",
+          "snippet": "# How and Why Interest Rate Changes by the Federal Reserve Affect the US Dollar and Gold Prices\nA stronger dollar makes gold and silver more expensive for buyers using other currencies. This generally",
+          "published_date": "Mon, 10 Jun 2024 14:02:54 GMT"
         }
       ]
     },
@@ -87,7 +87,7 @@
         {
           "source": "unknown",
           "title": "Geopolitical Risk Premium Lifting Gold Prices 2026",
-          "url": "https://discoveryalert.com.au/gold-geopolitical-risk-premium-prices-central-banks-2026",
+          "url": "https://discoveryalert.com/gold-geopolitical-risk-premium-prices-central-banks-2026",
           "snippet": "# How Geopolitical Risk Premium Is Lifting Gold Prices in 2026\n## What the Geopolitical Risk Premium Actually Means\n### Why Gold Outperforms Other Crisis Hedges\nThe Swiss franc and Japanese yen, while",
           "published_date": "Sat, 16 May 2026 20:44:51 GMT"
         },
@@ -95,7 +95,7 @@
           "source": "unknown",
           "title": "OCBC Bank: USD Weakness Is Reviving Gold Safe Haven Demand in 2026 — Coincu",
           "url": "https://coincu.com/ocbc-bank-usd-weakness-gold-safe-haven-demand",
-          "snippet": "# OCBC: Dollar No Longer Crowding Out Gold’s Safe-Haven Appeal\nThe core of OCBC’s analysis rests on a specific mechanism that most market commentary overlooks. Dollar strength had been actively suppre",
+          "snippet": "# Gold’s Pullback From $5,595 ATH Creates the Backdrop for OCBC’s Call\nUSD Index Weakens\n\nA retreating US Dollar Index lowers the opportunity cost of holding gold, a non-yielding asset, making bullion",
           "published_date": "Wed, 25 Mar 2026 04:33:28 GMT"
         },
         {
@@ -109,7 +109,7 @@
           "source": "unknown",
           "title": "Gold Price & Geopolitical Risk 2026 — Why War Drives Gold Higher",
           "url": "https://www.orreryx.io/gold-geopolitical-risk",
-          "snippet": "Why war, sanctions, and central-bank de-dollarisation drive gold to record highs — the mechanisms behind the safe-haven trade, the 2026 data, and how to position a portfolio for geopolitical shock.\n\nG",
+          "snippet": "Active conflicts in Ukraine and the Middle East, an unresolved Taiwan question, and a fracturing global order keep a persistent geopolitical risk premium embedded in the gold price. Each escalation — ",
           "published_date": "Tue, 14 Jul 2026 00:00:00 GMT"
         }
       ]
@@ -140,10 +140,10 @@
         },
         {
           "source": "unknown",
-          "title": "Central Bank Gold Buying vs. Western ETF Selling",
-          "url": "https://discoveryalert.com/gold-central-bank-buying-etf-outflows-2026-demand-split",
-          "snippet": "# Central Bank Gold Buying vs Western ETF Selling in 2026\n## What Is Driving Central Bank Gold Accumulation?\n### Which Central Banks Led Q2 2026 Purchases?\n| Central Bank | Q2 2026 Purchases | Cumulat",
-          "published_date": "Mon, 03 Aug 2026 06:12:20 GMT"
+          "title": "mid-east.info on Instagram: \"Central bank buying jumps 42% as gold ETF inflows rebound in Q3 2026 Central banks added 321 tonnes …\"",
+          "url": "https://www.instagram.com/p/DfRhTlpFH_d",
+          "snippet": "# mid-east.info on Instagram: \"Central bank buying jumps 42% as gold ETF inflows rebound in Q3 2026 Central banks added 321 tonnes …\"\n\nCentral bank buying jumps 42% as gold ETF inflows rebound in Q3 2",
+          "published_date": "Tue, 03 Nov 2026 09:06:05 GMT"
         }
       ]
     },
@@ -166,17 +166,17 @@
         },
         {
           "source": "unknown",
-          "title": "China Gold Reserves: Holdings, Strategy and Trends",
-          "url": "https://www.bullionstar.co.nz/gold-university/central-bank-gold-policies-peoples-bank-china",
-          "snippet": "# China Gold Reserves: Holdings, Strategy, and Recent Trends\n- China’s central bank, the People’s Bank of China (PBoC), officially holds 2,366 tonnes of gold, a record high following 21 consecutive mo",
-          "published_date": null
-        },
-        {
-          "source": "unknown",
           "title": "China's gold reserves lag global average at 8%",
           "url": "https://www.nukoud.com/markets-data/china-s-gold-vault-push-a-long-road-to-catch-the-global-average",
           "snippet": "# PBoC Buying Accelerates After 21 Months of Accumulation\nThe People's Bank of China(PBoC) added 19.9 tonnes of gold in July 2026, its largest single-month purchase since October 2023, taking total re",
           "published_date": "Wed, 26 Aug 2026 09:35:30 GMT"
+        },
+        {
+          "source": "unknown",
+          "title": "China gold purchase August 2026 largest since 2023 | GoldRate.info",
+          "url": "https://goldrate.info/blog/china-gold-purchase-august-2026-largest",
+          "snippet": "The People’s Bank of China (PBoC) added 650,000 troy ounces of gold to its reserves in August, marking the largest monthly increase since late 2023 and the 22nd successive month of purchases. The cont",
+          "published_date": "Mon, 14 Sep 2026 15:10:32 GMT"
         }
       ]
     },
@@ -187,15 +187,8 @@
           "source": "unknown",
           "title": "Gold Price Today – July 31, 2026: Latest Market Updates",
           "url": "https://naturalresourcestocks.net/gold-price-today-july-31-2026",
-          "snippet": "# Gold Price Today at a Glance\n- Current gold spot price July 31 2026: $4,078.53 per ounce\n- Previous close: $4,103.84 per ounce\n- Daily change: -$25.31, or approximately -0.62%\n- Today’s trading rang",
+          "snippet": "As of Jul 31, 2026 at 12:58 AM EDT, the live Gold spot price for 1 ounce of Gold in U.S. dollars (USD) is $4,078.53; 1 gram of Gold is $131.13; and 1 kilogram of Gold is $131,127.78. Gold spot price c",
           "published_date": "Fri, 31 Jul 2026 05:40:27 GMT"
-        },
-        {
-          "source": "unknown",
-          "title": "Gold Prices Today: 3 Key Levels After Gold Hits $4,696.98",
-          "url": "https://www.profilenews.com/en/gold-prices-today-4696-us-inflation-fed",
-          "snippet": "# Gold Prices Today: Gold Pulls Back After Hitting $4,696.98\nGold prices today are trading near $4,649.85 an ounce in the latest market snapshot, down 0.03%, or $1.53, after reaching an intraday high ",
-          "published_date": "Tue, 25 Aug 2026 07:09:19 GMT"
         },
         {
           "source": "unknown",
@@ -206,10 +199,17 @@
         },
         {
           "source": "unknown",
-          "title": "22 August Gold Update: Gold And Silver Prices Remain Steady In Bullion Market",
-          "url": "https://www.oneworldnews.com/desh-ki-baat/22-august-gold-update",
-          "snippet": "# 22 August Gold Update: Gold And Silver Prices Remain Steady In Bullion Market\n## 22 August Gold Update: Gold And Silver Prices Today Remain Stable At Current Bullion Market Rates\nAccording to today’",
-          "published_date": "Sat, 22 Aug 2026 06:56:31 GMT"
+          "title": "gold price at comex today",
+          "url": "https://www.instagram.com/popular/gold-price-at-comex-today",
+          "snippet": "# gold price at comex today\n## Posts\n### @oneworldnewscom\nHere’s your latest update on gold and silver prices in the Indian bullion market today.\n\nAfter recent strong rallies, the precious metals mark",
+          "published_date": "Tue, 15 Dec 2026 06:00:00 GMT"
+        },
+        {
+          "source": "unknown",
+          "title": "Gold Price Today | Price of Gold Per Ounce | 24 Hour Spot Chart | KITCO",
+          "url": "https://www.kitco.com/charts/gold?x=1",
+          "snippet": "# Gold Price Today — Per Ounce, Gram and Kilo\n| Unit | Gold Price (USD) | Change | Low | High |\n|---|---|---|---|---|\n| Gold price per ounce | $3,634.70 | -$1.10 | $3,633.30 | $3,641.70 |\n| Gold price",
+          "published_date": "Sun, 27 Dec 2026 23:10:00 GMT"
         }
       ]
     }
@@ -504,6 +504,11 @@
       "date": "2026-12-24",
       "usd": 3646.7,
       "chg": 0.78
+    },
+    {
+      "date": "2026-12-27",
+      "usd": 3625.6,
+      "chg": -0.58
     }
   ]
 }
