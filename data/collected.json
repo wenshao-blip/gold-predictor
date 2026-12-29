@@ -1,23 +1,30 @@
 {
-  "timestamp": "2026-12-28 10:16",
+  "timestamp": "2026-12-29 12:18",
   "gold_price": {
-    "usd_per_oz": 3612.219971,
-    "timestamp": "2026-12-28 10:16",
+    "usd_per_oz": 3612.560059,
+    "timestamp": "2026-12-29 12:18",
     "source": "gold-api.com"
   },
   "vix": {
-    "value": 14.82,
-    "timestamp": "2026-12-28 10:16"
+    "value": 15.43,
+    "timestamp": "2026-12-29 12:18"
   },
   "fx": {
-    "rate": 6.685703,
-    "timestamp": "2026-12-28 10:16"
+    "rate": 6.691605,
+    "timestamp": "2026-12-29 12:18"
   },
-  "cny_per_gram": 776.45,
+  "cny_per_gram": 777.21,
   "news": {
     "market": {
       "name": "市场行情",
       "items": [
+        {
+          "source": "unknown",
+          "title": "Gold Price Forecast and Analysis for Today, Tomorrow, Next Week, and Next Month - Investizo",
+          "url": "https://investizo.com/ms/forex-blog/analytics/26266-fundamental-analysis-gold-for-09-09-2024?theme=2",
+          "snippet": "# Gold Price Forecast for Today, Tomorrow, Next Week, and 30-Day Forecast\n## Key Takeaways\n30-day outlook: Consolidation between $3,700–$3,900, with a bullish path back above $4,000 if real yields eas",
+          "published_date": "Thu, 20 Aug 2026 06:23:42 GMT"
+        },
         {
           "source": "unknown",
           "title": "Gold Price Forecast Today: XAU/USD Recovers Ahead of NFP While Traders Watch Key $4,500 Resistance",
@@ -27,24 +34,17 @@
         },
         {
           "source": "unknown",
+          "title": "Gold Price Forecast Today: XAU/USD Holds Above $3,659 Pivot | ForexR",
+          "url": "https://forexr.com/analysis/gold-forecast-2026-12-17",
+          "snippet": "# Gold Price Forecast Today: XAU/USD Holds Above $3,659 Pivot\n## Bottom Line\nGold has recovered from the day low at 3652.88 and trades above the daily pivot at 3659.19, but daily and H4 trend readings",
+          "published_date": "Thu, 17 Dec 2026 06:19:17 GMT"
+        },
+        {
+          "source": "unknown",
           "title": "Gold Price Outlook Today: XAU/USD Analysis and Market Forecast | Headway",
           "url": "https://hw.online/faq/gold-price-outlook-today-xauusd-analysis-market-forecast",
           "snippet": "# Short-Term Trading Scenarios and Price Forecasts\n## Bullish vs. Bearish Outlook: Key Price Targets for Today\n$5,266.41, contingent on strong buying pressure and favorable economic data.\n\nBearish Out",
           "published_date": "Mon, 20 Jul 2026 22:10:03 GMT"
-        },
-        {
-          "source": "unknown",
-          "title": "Gold (XAU/USD) Price Forecast and Analysis for Today, Tomorrow, Next Week, and 30 Days | LiteFinance",
-          "url": "https://www.litefinance.org/blog/analysts-opinions/gold-price-prediction-forecast/daily-and-weekly?t=0",
-          "snippet": "# Expert Technical Analysis for XAU/USD for Today\nVWAP and SMA20 are below the market price, which suggests buying pressure.\n\nLiteFinance: Expert Technical Analysis for XAU/USD for Today\n\n### Trading ",
-          "published_date": "Thu, 24 Dec 2026 09:08:46 GMT"
-        },
-        {
-          "source": "unknown",
-          "title": "Gold Price Forecast Today: XAU/USD Below $4,050 Fed Impact",
-          "url": "https://livepriceofgoold.com/gold-price-forecast-xau-usd-today",
-          "snippet": "# Gold Price Forecast Today: XAU/USD Below $4,050 Fed Impact\n## Gold Price Forecast: XAU/USD Sellers Keep the Upper Hand Below the 21-Day SMA\nSummary Answer: Gold remains under seller control as long ",
-          "published_date": "Thu, 16 Jul 2026 19:52:59 GMT"
         }
       ]
     },
@@ -119,13 +119,6 @@
       "items": [
         {
           "source": "unknown",
-          "title": "Gold Price - XAU/USD Q4 2026: Can the Support Drive a Recovery? for OANDA:XAUUSD by tohaitrieu — TradingView",
-          "url": "https://www.tradingview.com/chart/XAUUSD/Hqb6Hf49-Gold-Price-XAU-USD-Q4-2026-Can-the-Support-Drive-a-Recovery",
-          "snippet": "# Gold Price - XAU/USD Q4 2026: Can the Support Drive a Recovery?\nThis article walks through demand, conflict, bond yields, inflation, interest rates and technicals to answer one question: is that sup",
-          "published_date": "Wed, 28 Oct 2026 03:11:36 GMT"
-        },
-        {
-          "source": "unknown",
           "title": "298 Tonnes of ETF Gold Is Underwater. Central Banks Aren't.",
           "url": "https://goldsilver.com/industry-news/goldsilver-news/gold-etf-outflows-central-bank-buying-divergence-2026",
           "snippet": "# What’s happening in the ETF market right now?\n## Who is buying on the other side?\nHere is where the two markets stop talking to each other. The World Gold Council’s 2026 Central Bank Gold Reserves S",
@@ -140,10 +133,17 @@
         },
         {
           "source": "unknown",
-          "title": "mid-east.info on Instagram: \"Central bank buying jumps 42% as gold ETF inflows rebound in Q3 2026 Central banks added 321 tonnes …\"",
-          "url": "https://www.instagram.com/p/DfRhTlpFH_d",
-          "snippet": "# mid-east.info on Instagram: \"Central bank buying jumps 42% as gold ETF inflows rebound in Q3 2026 Central banks added 321 tonnes …\"\n\nCentral bank buying jumps 42% as gold ETF inflows rebound in Q3 2",
-          "published_date": "Tue, 03 Nov 2026 09:06:05 GMT"
+          "title": "Central Bank Gold Buying vs. Western ETF Selling",
+          "url": "https://discoveryalert.com/gold-central-bank-buying-etf-outflows-2026-demand-split",
+          "snippet": "# Central Bank Gold Buying vs Western ETF Selling in 2026\n## What Is Driving Central Bank Gold Accumulation?\n### Which Central Banks Led Q2 2026 Purchases?\n| Central Bank | Q2 2026 Purchases | Cumulat",
+          "published_date": "Mon, 03 Aug 2026 06:12:20 GMT"
+        },
+        {
+          "source": "unknown",
+          "title": "Gold ETF Outflows and Central-Bank Plans in 2026 – G70",
+          "url": "https://g70capital.com/insight-gold-diverging-signals-2026?lang=en",
+          "snippet": "# Gold ETF outflows and central-bank buying plans in 2026\n## One market, different time horizons\n45%\n\nexpected their own institution's gold holdings to increase\n\n-74 tonnes\n\nchange in global physicall",
+          "published_date": "Tue, 11 Aug 2026 00:00:00 GMT"
         }
       ]
     },
@@ -185,45 +185,40 @@
       "items": [
         {
           "source": "unknown",
-          "title": "Gold Price Today – July 31, 2026: Latest Market Updates",
-          "url": "https://naturalresourcestocks.net/gold-price-today-july-31-2026",
-          "snippet": "As of Jul 31, 2026 at 12:58 AM EDT, the live Gold spot price for 1 ounce of Gold in U.S. dollars (USD) is $4,078.53; 1 gram of Gold is $131.13; and 1 kilogram of Gold is $131,127.78. Gold spot price c",
-          "published_date": "Fri, 31 Jul 2026 05:40:27 GMT"
+          "title": "https://headlinetrack.com/gold-price-today",
+          "url": "https://headlinetrack.com/gold-price-today",
+          "snippet": "# Gold Price Today\n## Gold Price Table\n\\ Prices are international spot prices in USD.\n\n## Today’s Market Summary\n\nGold prices moved higher today, with the latest quote near $3,676.97 per oz and a dail",
+          "published_date": "Sun, 28 Jun 2026 00:00:00 GMT"
         },
         {
           "source": "unknown",
-          "title": "LIVE | Gold Price Today: MCX Gold Rises ₹1.26 Lakh, Silver at ₹1.75 as Markets Await US Inflation Data — Check Latest 24K, 22K, 18K Gold Rate in Delhi, Mumbai, Kerala, Hyderabad, Pune & More",
-          "url": "https://sundayguardianlive.com/business/live-gold-price-today-mcx-gold-rises-126-lakh-silver-at-175-as-markets-await-us-inflation-data-check-latest-24k-22k-18k-gold-rate-in-delhi-mumbai-kerala-hyderabad-pune-more-326515",
-          "snippet": "55\n\nGold Rate Today, November 23, 2026: The prices of gold rebounded on November 23 following one of the steepest declines that have been observed in recent times. The global spot rate moved up by 2.1",
-          "published_date": "Mon, 23 Nov 2026 10:31:16 GMT"
+          "title": "Gold Prices Today: 3 Key Levels After Gold Hits $4,696.98",
+          "url": "https://www.profilenews.com/en/gold-prices-today-4696-us-inflation-fed",
+          "snippet": "# Gold Prices Today: Gold Pulls Back After Hitting $4,696.98\nGold prices today are trading near $4,649.85 an ounce in the latest market snapshot, down 0.03%, or $1.53, after reaching an intraday high ",
+          "published_date": "Tue, 25 Aug 2026 07:09:19 GMT"
         },
         {
           "source": "unknown",
-          "title": "gold price at comex today",
-          "url": "https://www.instagram.com/popular/gold-price-at-comex-today",
-          "snippet": "# gold price at comex today\n## Posts\n### @oneworldnewscom\nHere’s your latest update on gold and silver prices in the Indian bullion market today.\n\nAfter recent strong rallies, the precious metals mark",
-          "published_date": "Tue, 15 Dec 2026 06:00:00 GMT"
+          "title": "Gold Price Today: Live XAUUSD Chart, Pivots & News | ForexPulse",
+          "url": "https://www.forexpulse.io/gold-price",
+          "snippet": "# Gold Price Today\n## Gold news\nAll news →\n- Gold Faces $3,700 Test Amid Hawkish Fed Tightening and Divergent SentimentGold tests $3,700 support as hawkish Fed policy and rising US yields offset retai",
+          "published_date": "Fri, 11 Dec 2026 11:00:00 GMT"
         },
         {
           "source": "unknown",
-          "title": "Gold Price Today | Price of Gold Per Ounce | 24 Hour Spot Chart | KITCO",
-          "url": "https://www.kitco.com/charts/gold?x=1",
-          "snippet": "# Gold Price Today — Per Ounce, Gram and Kilo\n| Unit | Gold Price (USD) | Change | Low | High |\n|---|---|---|---|---|\n| Gold price per ounce | $3,634.70 | -$1.10 | $3,633.30 | $3,641.70 |\n| Gold price",
-          "published_date": "Sun, 27 Dec 2026 23:10:00 GMT"
+          "title": "Gold Price Today $3,797.06/oz | USD & ZAR",
+          "url": "https://markets.nationalcoal.co.za/gold-price-today",
+          "snippet": "Gold Benchmark\n\n# Gold Price Today\n\nTrack the latest Gold benchmark, daily market movement, and latest gold pricing indicators.\n\n## GOLD MARKET SNAPSHOT\n\n### Gold USD / Troy Ounce\n\nCurrent Price\n\n$3,7",
+          "published_date": "Thu, 09 Jul 2026 10:00:00 GMT"
         }
       ]
     }
   },
   "price_history": [
     {
-      "date": "2026-10-05",
-      "usd": 4156.8,
-      "chg": 0
-    },
-    {
       "date": "2026-10-06",
       "usd": 4187.1,
-      "chg": 0.73
+      "chg": 0
     },
     {
       "date": "2026-10-07",
@@ -506,9 +501,9 @@
       "chg": 0.78
     },
     {
-      "date": "2026-12-27",
-      "usd": 3625.6,
-      "chg": -0.58
+      "date": "2026-12-28",
+      "usd": 3628.2,
+      "chg": -0.51
     }
   ]
 }
