@@ -1,19 +1,19 @@
 {
-  "timestamp": "2027-01-01 10:59",
+  "timestamp": "2027-01-02 10:47",
   "gold_price": {
     "usd_per_oz": 3577.629883,
-    "timestamp": "2027-01-01 10:59",
+    "timestamp": "2027-01-02 10:47",
     "source": "gold-api.com"
   },
   "vix": {
     "value": 17.69,
-    "timestamp": "2027-01-01 10:59"
+    "timestamp": "2027-01-02 10:47"
   },
   "fx": {
-    "rate": 6.676298,
-    "timestamp": "2027-01-01 10:59"
+    "rate": 6.67949,
+    "timestamp": "2027-01-02 10:47"
   },
-  "cny_per_gram": 767.93,
+  "cny_per_gram": 768.3,
   "news": {
     "market": {
       "name": "市场行情",
@@ -53,17 +53,17 @@
       "items": [
         {
           "source": "unknown",
-          "title": "Gold price prediction: How Fed rate hike will affect gold rates in India? Impact on yellow metal decoded here | Stock Market News",
-          "url": "https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here/amp-11796555110164.html",
-          "snippet": "According to market experts, the Fed's interest rate decision is particularly important for gold because the precious metal does not offer interest income. A rate hike can strengthen the US dollar and",
-          "published_date": "Sun, 06 Dec 2026 11:39:46 GMT"
-        },
-        {
-          "source": "unknown",
           "title": "How Federal Reserve Policy Affects Gold Prices | Cedar Gold",
           "url": "https://cedargoldgroup.com/the-retirement-risk-the-fed-creates-that-nobody-warns-you-about",
           "snippet": "# Table of Contents\n## Dollar Strength and Its Complicated Relationship with Gold\nWhen the dollar strengthens, each dollar buys more gold, which means fewer dollars are needed to purchase an ounce. Fo",
           "published_date": "Sat, 06 Jun 2026 03:30:52 GMT"
+        },
+        {
+          "source": "unknown",
+          "title": "Gold prices fell sharply after the Fed raised interest rates; what is the long-term trend?",
+          "url": "https://www.vietnam.vn/en/gia-vang-giam-manh-sau-khi-fed-tang-lai-suat-xu-huong-dai-han-ra-sao",
+          "snippet": "When interest rates in the US rise, assets priced in USD become more attractive, potentially driving capital flows toward the greenback. A stronger USD is generally detrimental to gold, as the preciou",
+          "published_date": "Thu, 17 Sep 2026 05:40:40 GMT"
         },
         {
           "source": "unknown",
@@ -74,10 +74,10 @@
         },
         {
           "source": "unknown",
-          "title": "Gold prices fell sharply after the Fed raised interest rates; what is the long-term trend?",
-          "url": "https://www.vietnam.vn/en/gia-vang-giam-manh-sau-khi-fed-tang-lai-suat-xu-huong-dai-han-ra-sao",
-          "snippet": "When interest rates in the US rise, assets priced in USD become more attractive, potentially driving capital flows toward the greenback. A stronger USD is generally detrimental to gold, as the preciou",
-          "published_date": "Thu, 17 Sep 2026 05:40:40 GMT"
+          "title": "How Interest Rates & the Federal Reserve Affect Gold Prices - Gold Bar Suppliers",
+          "url": "https://goldbarsuppliers.com/how-interest-rates-the-federal-reserve-affect-gold-prices",
+          "snippet": "# How Interest Rates & the Federal Reserve Affect Gold Prices\nGenerally, gold prices tend to fall when interest rates rise and rise when rates fall. Higher rates increase the opportunity cost of holdi",
+          "published_date": "Mon, 23 Feb 2026 08:03:50 GMT"
         }
       ]
     },
@@ -126,13 +126,6 @@
         },
         {
           "source": "unknown",
-          "title": "The History of Money #5: Gold ETFs & Central Banks — Where Is Gold Now | Digital Phoenix Special",
-          "url": "https://www.youtube.com/watch?v=uRu1AQyIHJc",
-          "snippet": "# The History of Money #5: Gold ETFs & Central Banks — Where Is Gold Now / Digital Phoenix Special\nFrom GLD's 2004 launch and the 20-year rise of gold ETFs (record $89bn inflows in 2025, November 2026",
-          "published_date": "Sat, 26 Dec 2026 00:00:00 GMT"
-        },
-        {
-          "source": "unknown",
           "title": "298 Tonnes of ETF Gold Is Underwater. Central Banks Aren't.",
           "url": "https://goldsilver.com/industry-news/goldsilver-news/gold-etf-outflows-central-bank-buying-divergence-2026",
           "snippet": "# What’s happening in the ETF market right now?\n## Who is buying on the other side?\nHere is where the two markets stop talking to each other. The World Gold Council’s 2026 Central Bank Gold Reserves S",
@@ -144,6 +137,13 @@
           "url": "https://limitlessmetals.com/2026/10/06/auto-central-banks-buy-39-tonnes-gold-august-2026",
           "snippet": "# Investors Are Buying Gold Too\nCentral banks reported 39 tonnes of net buying, while global gold ETF holdings increased by 121 tonnes.\n\nThe two categories are measured differently and should not simp",
           "published_date": "Wed, 07 Oct 2026 01:26:19 GMT"
+        },
+        {
+          "source": "unknown",
+          "title": "Central Bank Gold Buying vs. Western ETF Selling",
+          "url": "https://discoveryalert.com/gold-central-bank-buying-etf-outflows-2026-demand-split",
+          "snippet": "# Central Bank Gold Buying vs Western ETF Selling in 2026\n## What Is Driving Central Bank Gold Accumulation?\n### Which Central Banks Led Q2 2026 Purchases?\n| Central Bank | Q2 2026 Purchases | Cumulat",
+          "published_date": "Mon, 03 Aug 2026 06:12:20 GMT"
         }
       ]
     },
@@ -166,23 +166,37 @@
         },
         {
           "source": "unknown",
-          "title": "China gold purchase August 2026 largest since 2023 | GoldRate.info",
-          "url": "https://goldrate.info/blog/china-gold-purchase-august-2026-largest",
-          "snippet": "The People’s Bank of China (PBoC) added 650,000 troy ounces of gold to its reserves in August, marking the largest monthly increase since late 2023 and the 22nd successive month of purchases. The cont",
-          "published_date": "Mon, 14 Sep 2026 15:10:32 GMT"
-        },
-        {
-          "source": "unknown",
           "title": "China's gold reserves lag global average at 8%",
           "url": "https://www.nukoud.com/markets-data/china-s-gold-vault-push-a-long-road-to-catch-the-global-average",
           "snippet": "# PBoC Buying Accelerates After 21 Months of Accumulation\nThe People's Bank of China(PBoC) added 19.9 tonnes of gold in July 2026, its largest single-month purchase since October 2023, taking total re",
           "published_date": "Wed, 26 Aug 2026 09:35:30 GMT"
+        },
+        {
+          "source": "unknown",
+          "title": "China’s Gold Reserves Hit 75.4 Million Ounces: What 20 Months of PBOC Buying Means for Foreign Investors | China Gateway 360",
+          "url": "https://china-gateway360.com/china-gold-reserves-pboc-buying-foreign-investors-yuan-2026",
+          "snippet": "# One Data Point\nThe number to remember: 5.5% — that is the share of China’s reserves held in gold, up from 3.3% in 2022 but still a fraction of the 70%+ held by the US Federal Reserve. If China aims ",
+          "published_date": "Wed, 08 Jul 2026 19:36:30 GMT"
         }
       ]
     },
     "afternoon": {
       "name": "午后动态",
       "items": [
+        {
+          "source": "unknown",
+          "title": "Gold and Silver Rate Update Today, 30 December 2026: Gold Rises Marginally, Silver Prices Decline",
+          "url": "https://www.oneworldnews.com/desh-ki-baat/gold-and-silver-rate-update-today-30-december-2026",
+          "snippet": "# Gold and Silver Rate Update Today, 30 December 2026: Gold Rises Marginally, Silver Prices Decline\nAccording to the latest update, 24-karat gold is priced at ₹1,24,050 per 10 grams, registering a ris",
+          "published_date": "Wed, 30 Dec 2026 07:13:52 GMT"
+        },
+        {
+          "source": "unknown",
+          "title": "Gold Price Today – July 31, 2026: Latest Market Updates",
+          "url": "https://naturalresourcestocks.net/gold-price-today-july-31-2026",
+          "snippet": "# Gold Price Today at a Glance\n- Current gold spot price July 31 2026: $4,078.53 per ounce\n- Previous close: $4,103.84 per ounce\n- Daily change: -$25.31, or approximately -0.62%\n- Today’s trading rang",
+          "published_date": "Fri, 31 Jul 2026 05:40:27 GMT"
+        },
         {
           "source": "unknown",
           "title": "Gold Prices Today: 3 Key Levels After Gold Hits $4,696.98",
@@ -194,22 +208,8 @@
           "source": "unknown",
           "title": "LIVE | Gold Price Today: MCX Gold Rises ₹1.26 Lakh, Silver at ₹1.75 as Markets Await US Inflation Data — Check Latest 24K, 22K, 18K Gold Rate in Delhi, Mumbai, Kerala, Hyderabad, Pune & More",
           "url": "https://sundayguardianlive.com/business/live-gold-price-today-mcx-gold-rises-126-lakh-silver-at-175-as-markets-await-us-inflation-data-check-latest-24k-22k-18k-gold-rate-in-delhi-mumbai-kerala-hyderabad-pune-more-326515",
-          "snippet": "55\n\nGold Rate Today, November 23, 2026: The prices of gold rebounded on November 23 following one of the steepest declines that have been observed in recent times. The global spot rate moved up by 2.1",
+          "snippet": "# WATCH LIVE Gold Price Today / International Gold Rates\nInternational bullion prices moved higher as the US dollar’s rally lost momentum.\n|  |  |  |\n|---|---|---|\n| Gold benchmark | Latest reported p",
           "published_date": "Mon, 23 Nov 2026 10:31:16 GMT"
-        },
-        {
-          "source": "unknown",
-          "title": "22 August Gold Update: Gold And Silver Prices Remain Steady In Bullion Market",
-          "url": "https://www.oneworldnews.com/desh-ki-baat/22-august-gold-update",
-          "snippet": "# 22 August Gold Update: Gold And Silver Prices Remain Steady In Bullion Market\n## 22 August Gold Update: Gold And Silver Prices Today Remain Stable At Current Bullion Market Rates\nAccording to today’",
-          "published_date": "Sat, 22 Aug 2026 06:56:31 GMT"
-        },
-        {
-          "source": "unknown",
-          "title": "Gold Price Today $3,797.06/oz | USD & ZAR",
-          "url": "https://markets.nationalcoal.co.za/gold-price-today",
-          "snippet": "Gold Benchmark\n\n# Gold Price Today\n\nTrack the latest Gold benchmark, daily market movement, and latest gold pricing indicators.\n\n## GOLD MARKET SNAPSHOT\n\n### Gold USD / Troy Ounce\n\nCurrent Price\n\n$3,7",
-          "published_date": "Thu, 09 Jul 2026 10:00:00 GMT"
         }
       ]
     }
@@ -502,8 +502,8 @@
     },
     {
       "date": "2026-12-31",
-      "usd": 3588.9,
-      "chg": 1.56
+      "usd": 3596.7,
+      "chg": 1.79
     }
   ]
 }
